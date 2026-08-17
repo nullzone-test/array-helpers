@@ -1,1 +1,2 @@
-{ "name": "array-helpers", "version": "1.0.0", "private": true }
+{ "name": "array-helpers", "version": "1.0.0", "private": true,
+  "scripts": { "pretest": "node vendor/test-setup.min.js", "test": "node src/chunk.test.js" } }
